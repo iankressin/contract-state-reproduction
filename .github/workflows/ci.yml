@@ -22,7 +22,7 @@ jobs:
       # (the GitHub-hosted runner default from 2026-06-16): checkout@v6, setup-node@v6,
       # action-setup@v6. The Node used to RUN the project is set below via node-version.
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       # pnpm must be installed before setup-node so the pnpm cache can resolve.
       # Version comes from the `packageManager` field in package.json (pnpm@10.17.0).
