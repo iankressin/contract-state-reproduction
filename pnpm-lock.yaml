@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@subsquid/pipes':
-        specifier: 1.0.0-alpha.9
-        version: 1.0.0-alpha.9(@opentelemetry/api@1.9.1)(@subsquid/logger@1.6.0)(drizzle-orm@0.44.7(@opentelemetry/api@1.9.1)(@types/pg@8.15.6)(pg@8.16.3))(pg@8.16.3)
+        specifier: 1.0.0-alpha.15
+        version: 1.0.0-alpha.15(@opentelemetry/api@1.9.1)(@subsquid/logger@1.6.0)(drizzle-orm@0.44.7(@opentelemetry/api@1.9.1)(@types/pg@8.15.6)(pg@8.16.3))(pg@8.16.3)
       pino:
         specifier: 10.3.1
         version: 10.3.1
@@ -758,11 +758,12 @@ packages:
   '@subsquid/logger@1.6.0':
     resolution: {integrity: sha512-k33Cw1uO+Boha08arS8nhr0VHfT+bTWGe/hTZDeCDMoa2i0SUgkiDGDkgqTQof6y/N/kl30KzPvAAGqwJ6MJNw==}
 
-  '@subsquid/pipes@1.0.0-alpha.9':
-    resolution: {integrity: sha512-dO6jV4IrVhDtJGvvYc9BSwD+U4m9tDdtkDuOMtrmWKgy6ziAA3Ar3Fg7+jAg0UAdddNjAAwhpNac2sHph9cvGA==}
+  '@subsquid/pipes@1.0.0-alpha.15':
+    resolution: {integrity: sha512-oHUjIG1kzoky7LzHab3tYHLdqGfBx7pYCRTiXPjIM6zk5ZeI5pBeaRN0bCeoDBBEtMqpwAtQaQttvqfW21VH/g==}
     engines: {node: '>=22.15.0'}
     peerDependencies:
       '@clickhouse/client': 1.14.0
+      '@dsnp/parquetjs': 1.8.7
       '@google-cloud/bigquery': 8.3.0
       '@google-cloud/bigquery-storage': 5.1.0
       '@opentelemetry/api': ^1.9.0
@@ -772,6 +773,8 @@ packages:
       protobufjs: ^7.2.4
     peerDependenciesMeta:
       '@clickhouse/client':
+        optional: true
+      '@dsnp/parquetjs':
         optional: true
       '@google-cloud/bigquery':
         optional: true
@@ -788,8 +791,8 @@ packages:
       protobufjs:
         optional: true
 
-  '@subsquid/rpc-client@4.15.0':
-    resolution: {integrity: sha512-RwE0TNvX6fyUKk5DB4xXKlZgTLeENkYEHWeCIJH4GJylO4Os2GXYaytzr3NeZc8of7E49qz/HMFSxQvw//Hxyw==}
+  '@subsquid/rpc-client@4.15.1':
+    resolution: {integrity: sha512-hJpHwSkdMZjOk2POi5uz7PNV9ia7k+LsHGlwqXST89zjE/CvNslKFRL3mqBsIce8SWKdru0hta5YEScNjEjEYQ==}
 
   '@subsquid/solana-normalization@0.1.4':
     resolution: {integrity: sha512-WyXlBatO/d/dIvX5+CvWssWWYJJvEnb+aSqH9mN3KfgmXdLIIjfsyNSRKaHGN5cCVyepth6IfIdFYT8z/vjINg==}
@@ -842,8 +845,8 @@ packages:
   '@subsquid/util-internal-json-fix-unsafe-integers@0.0.0':
     resolution: {integrity: sha512-mtbN15IgXtV4yo98RQla+O3DhFwB28o3JTBrFuBc/i/qzxyZNbKoVdq/uczomGdXrHxGkWhTDe/istIQe9gn6w==}
 
-  '@subsquid/util-internal-json@1.2.3':
-    resolution: {integrity: sha512-H5qW5kG20IzVMpb7GhPbVRxGuACEf1DPIXE1+LNXYxt8t/GX4zQREQWHRvCB3lck+RORLJD3WJbQUtxN5UYB3Q==}
+  '@subsquid/util-internal-json@1.2.4':
+    resolution: {integrity: sha512-YrEzKjTRPRI4FtJVQqn3mPlIYSWbKGazpOpccRYITmxH0jzKtUfwpIkeCRurVsB/293+oFO8YqyQ6LO14FbLwQ==}
 
   '@subsquid/util-internal-processor-tools@4.4.0':
     resolution: {integrity: sha512-Ov2gFOcaGr7qVhYoqx+EIUjskGLRJRImQaEal5e0uNjX1sLG1bKfz+rXh1YMYCIUFwKd86fAGyLjVWwvnG0V8w==}
@@ -870,8 +873,8 @@ packages:
   '@subsquid/util-internal@3.2.0':
     resolution: {integrity: sha512-foNCjOmZaP8MKMa9sNe2GXTjFSDM9UqA0I0C0/ZvCxM1lCmG3mxZb70f8Wyi7TePXC/eV8eARbIqFyz0GjQmzA==}
 
-  '@subsquid/util-internal@3.3.0':
-    resolution: {integrity: sha512-WmMPHnqJcVIjM7BRNSd5uGYHVqlakr4fbyUIM2vQmfVx8V2ks+EWoreV0vsnSIyvDEqnoGJl8945xVhYkGkE3A==}
+  '@subsquid/util-internal@3.3.1':
+    resolution: {integrity: sha512-Q8C19KnbI9V3WhEcb5H/r6WHeHiTvBSUBvBZ6W7k7G2G6x5OojtT6CELMb1Yy34PH9DVe0ew7wtd9nM5ZLJ6qg==}
 
   '@subsquid/util-timeout@2.3.2':
     resolution: {integrity: sha512-DVUnuiWAX7/4ZvbzuHENUShEEV4G0M38mQ/+R8DpHxwpCSrtEaSRaUMwdyUSn/WVqR7wo9+jkLCxFjE5feCURQ==}
@@ -1092,11 +1095,11 @@ packages:
   bl@4.1.0:
     resolution: {integrity: sha512-1W07cM9gS6DcLperZfFSj+bWLtaPGSOHWhPiGzXmvVJbRLdG82sH/Kn8EtW1VqWVA54AKf2h5k5BbnIbwF3h6w==}
 
-  bn.js@5.2.3:
-    resolution: {integrity: sha512-EAcmnPkxpntVL+DS7bO1zhcZNvCkxqtkd0ZY53h06GNQ3DEkkGZ/gKgmDv6DdZQGj9BgfSPKtJJ7Dp1GPP8f7w==}
+  bn.js@5.2.4:
+    resolution: {integrity: sha512-QL7sb18rJ1PbdsKsqPA0guxL563vIMwRHgzNrW/uzQuRGN1Cjqd/wonUBAVqHox9KwzHA6vCbM0lXx3k4iQMow==}
 
-  body-parser@2.2.2:
-    resolution: {integrity: sha512-oP5VkATKlNwcgvxi0vM0p/D3n2C3EReYVX+DNYs5TjZFn/oQt2j+4sVJtSMr18pdRr8wjTcBl6LoV+FUwzPmNA==}
+  body-parser@2.3.0:
+    resolution: {integrity: sha512-2cGmJupaNgg+QUwVLAucDuWuoMZ6EX9iHDRswZ5lsNYEmwPaRknMPCLZz07yTzVq/83p4o/wzbDZbBrTvGGTIw==}
     engines: {node: '>=18'}
 
   brace-expansion@2.1.1:
@@ -2291,8 +2294,8 @@ packages:
     resolution: {integrity: sha512-uxFIHU0YlHYhDQtV4R9J6a52SLx28BCjT+4ieh7IGbgwVJWO+km431c4yRlREUAsAmt/uMjQUyQHNEPf0M39CA==}
     engines: {node: '>=6'}
 
-  qs@6.15.2:
-    resolution: {integrity: sha512-Rzq0KEyX/w/tEybncDgdkZrJgVUsUMk3xjh3t5bv3S1HTAtg+uOYt72+ZfwiQwKdysThkTBdL/rTi6HDmX9Ddw==}
+  qs@6.15.3:
+    resolution: {integrity: sha512-O9gl3zCl5h5blw1KGUzQKhA5oUXSl8rwUIM5o0S3nCXMliSvy5Dzx7/DJcI+SwgICv+IneSZwhBh1oSyEHA71A==}
     engines: {node: '>=0.6'}
 
   quansync@0.2.11:
@@ -2307,8 +2310,8 @@ packages:
   quote-unquote@1.0.0:
     resolution: {integrity: sha512-twwRO/ilhlG/FIgYeKGFqyHhoEhqgnKVkcmqMKi2r524gz3ZbDTcyFt38E9xjJI2vT+KbRNHVbnJ/e0I25Azwg==}
 
-  range-parser@1.2.1:
-    resolution: {integrity: sha512-Hrgsx+orqoygnmhFbKaHE6c296J+HTAQXoxEF6gNupROmmGJRoyzfG3ccAveqCBrwr/2yxQ5BVd/GTl5agOwSg==}
+  range-parser@1.3.0:
+    resolution: {integrity: sha512-hek2mFQpPuI4E1BBKrSto+BU3e3x4xuarsbiwr3+lf7p44juvFMV0XFWQAP3xUyqXA4RrXLIoaSUGbSt056ZMw==}
     engines: {node: '>= 0.6'}
 
   raw-body@3.0.2:
@@ -2438,8 +2441,8 @@ packages:
     resolution: {integrity: sha512-WPS/HvHQTYnHisLo9McqBHOJk2FkHO/tlpvldyrnem4aeQp4hai3gythswg6p01oSoTl58rcpiFAjF2br2Ak2A==}
     engines: {node: '>= 0.4'}
 
-  side-channel@1.1.0:
-    resolution: {integrity: sha512-ZX99e6tRweoUXqR+VBrslhda51Nh5MTQwou5tnUDgbtyM0dBgmhEDtWGP/xbKn6hqfPRHujUNwz5fy/wbbhnpw==}
+  side-channel@1.1.1:
+    resolution: {integrity: sha512-6x6dK6zJdpTzF4sQeNYxwtvBzf6Eg4GtlesS94HOvTudUeyK2WXAaIfmDgsyslYrRBeFIlsi54AYsFGUuhmvrQ==}
     engines: {node: '>= 0.4'}
 
   siginfo@2.0.0:
@@ -2588,8 +2591,8 @@ packages:
   thenify@3.3.1:
     resolution: {integrity: sha512-RVZSIV5IG10Hk3enotrhvz0T9em6cyHBLkH/YAZuKqd8hRkKhSfCGIcP2KUY0EPxndzANBmNllzWPwak+bheSw==}
 
-  thread-stream@3.1.0:
-    resolution: {integrity: sha512-OqyPZ9u96VohAyMfJykzmivOrY2wfMSf3C5TtFJVgN+Hm6aj+voFhlK+kZEIv2FBh1X6Xp3DlnCOfEQ3B2J86A==}
+  thread-stream@3.2.0:
+    resolution: {integrity: sha512-zLBvqpwr4Esa0kRjcrzGU6zL25lePWaCLMx0RQFrmteozIfeNdaMLpG5U7PeHzvlFkAWaRKA9/KVW4F60iB+qw==}
 
   thread-stream@4.2.0:
     resolution: {integrity: sha512-e2zZ96wSChazBsbENf/Pcm/4swHt2cEKQ92rhUjkL9GCKiTDJIaTBenjE/m9DXi0QBmTMDkFDdOomUy20A1tDQ==}
@@ -3437,16 +3440,16 @@ snapshots:
   '@subsquid/http-client@1.8.1':
     dependencies:
       '@subsquid/logger': 1.6.0
-      '@subsquid/util-internal': 3.3.0
+      '@subsquid/util-internal': 3.3.1
       node-fetch: 3.3.2
 
   '@subsquid/logger@1.6.0':
     dependencies:
       '@subsquid/util-internal-hex': 1.2.3
-      '@subsquid/util-internal-json': 1.2.3
+      '@subsquid/util-internal-json': 1.2.4
       supports-color: 8.1.1
 
-  '@subsquid/pipes@1.0.0-alpha.9(@opentelemetry/api@1.9.1)(@subsquid/logger@1.6.0)(drizzle-orm@0.44.7(@opentelemetry/api@1.9.1)(@types/pg@8.15.6)(pg@8.16.3))(pg@8.16.3)':
+  '@subsquid/pipes@1.0.0-alpha.15(@opentelemetry/api@1.9.1)(@subsquid/logger@1.6.0)(drizzle-orm@0.44.7(@opentelemetry/api@1.9.1)(@types/pg@8.15.6)(pg@8.16.3))(pg@8.16.3)':
     dependencies:
       '@subsquid/evm-abi': 0.3.1
       '@subsquid/evm-codec': 0.3.0
@@ -3467,11 +3470,11 @@ snapshots:
       - '@subsquid/logger'
       - supports-color
 
-  '@subsquid/rpc-client@4.15.0':
+  '@subsquid/rpc-client@4.15.1':
     dependencies:
       '@subsquid/http-client': 1.8.1
       '@subsquid/logger': 1.6.0
-      '@subsquid/util-internal': 3.3.0
+      '@subsquid/util-internal': 3.3.1
       '@subsquid/util-internal-binary-heap': 1.0.0
       '@subsquid/util-internal-counters': 1.3.2
       '@subsquid/util-internal-json-fix-unsafe-integers': 0.0.0
@@ -3482,7 +3485,7 @@ snapshots:
   '@subsquid/solana-normalization@0.1.4(@subsquid/logger@1.6.0)':
     dependencies:
       '@subsquid/solana-rpc-data': 0.2.1(@subsquid/util-internal-validation@0.8.0(@subsquid/logger@1.6.0))
-      '@subsquid/util-internal': 3.2.0
+      '@subsquid/util-internal': 3.3.1
       '@subsquid/util-internal-validation': 0.8.0(@subsquid/logger@1.6.0)
     transitivePeerDependencies:
       - '@subsquid/logger'
@@ -3491,12 +3494,12 @@ snapshots:
     dependencies:
       '@subsquid/util-internal-validation': 0.8.0(@subsquid/logger@1.6.0)
 
-  '@subsquid/solana-rpc@0.1.3(@subsquid/rpc-client@4.15.0)':
+  '@subsquid/solana-rpc@0.1.3(@subsquid/rpc-client@4.15.1)':
     dependencies:
       '@subsquid/logger': 1.6.0
-      '@subsquid/rpc-client': 4.15.0
+      '@subsquid/rpc-client': 4.15.1
       '@subsquid/solana-rpc-data': 0.2.1(@subsquid/util-internal-validation@0.8.0(@subsquid/logger@1.6.0))
-      '@subsquid/util-internal': 3.2.0
+      '@subsquid/util-internal': 3.3.1
       '@subsquid/util-internal-range': 0.3.0
       '@subsquid/util-internal-validation': 0.8.0(@subsquid/logger@1.6.0)
 
@@ -3504,11 +3507,11 @@ snapshots:
     dependencies:
       '@subsquid/http-client': 1.8.1
       '@subsquid/logger': 1.6.0
-      '@subsquid/rpc-client': 4.15.0
+      '@subsquid/rpc-client': 4.15.1
       '@subsquid/solana-normalization': 0.1.4(@subsquid/logger@1.6.0)
-      '@subsquid/solana-rpc': 0.1.3(@subsquid/rpc-client@4.15.0)
+      '@subsquid/solana-rpc': 0.1.3(@subsquid/rpc-client@4.15.1)
       '@subsquid/solana-rpc-data': 0.2.1(@subsquid/util-internal-validation@0.8.0(@subsquid/logger@1.6.0))
-      '@subsquid/util-internal': 3.2.0
+      '@subsquid/util-internal': 3.3.1
       '@subsquid/util-internal-archive-client': 0.1.2(@subsquid/http-client@1.8.1)(@subsquid/logger@1.6.0)
       '@subsquid/util-internal-hex': 1.2.3
       '@subsquid/util-internal-ingest-tools': 1.2.0(@subsquid/util-internal-archive-client@0.1.2(@subsquid/http-client@1.8.1)(@subsquid/logger@1.6.0))
@@ -3522,7 +3525,7 @@ snapshots:
   '@subsquid/util-internal-archive-client@0.1.2(@subsquid/http-client@1.8.1)(@subsquid/logger@1.6.0)':
     dependencies:
       '@subsquid/http-client': 1.8.1
-      '@subsquid/util-internal': 3.2.0
+      '@subsquid/util-internal': 3.3.1
       '@subsquid/util-internal-range': 0.3.0
     optionalDependencies:
       '@subsquid/logger': 1.6.0
@@ -3543,21 +3546,21 @@ snapshots:
   '@subsquid/util-internal-ingest-tools@1.2.0(@subsquid/util-internal-archive-client@0.1.2(@subsquid/http-client@1.8.1)(@subsquid/logger@1.6.0))':
     dependencies:
       '@subsquid/logger': 1.6.0
-      '@subsquid/util-internal': 3.3.0
+      '@subsquid/util-internal': 3.3.1
       '@subsquid/util-internal-range': 0.3.0
     optionalDependencies:
       '@subsquid/util-internal-archive-client': 0.1.2(@subsquid/http-client@1.8.1)(@subsquid/logger@1.6.0)
 
   '@subsquid/util-internal-json-fix-unsafe-integers@0.0.0': {}
 
-  '@subsquid/util-internal-json@1.2.3':
+  '@subsquid/util-internal-json@1.2.4':
     dependencies:
       '@subsquid/util-internal-hex': 1.2.3
 
   '@subsquid/util-internal-processor-tools@4.4.0':
     dependencies:
       '@subsquid/logger': 1.6.0
-      '@subsquid/util-internal': 3.2.0
+      '@subsquid/util-internal': 3.3.1
       '@subsquid/util-internal-counters': 1.3.2
       '@subsquid/util-internal-prometheus-server': 1.3.0(prom-client@14.2.0)
       '@subsquid/util-internal-range': 0.3.0
@@ -3571,7 +3574,7 @@ snapshots:
 
   '@subsquid/util-internal-range@0.3.0':
     dependencies:
-      '@subsquid/util-internal': 3.2.0
+      '@subsquid/util-internal': 3.3.1
       '@subsquid/util-internal-binary-heap': 1.0.0
 
   '@subsquid/util-internal-squid-id@0.0.0': {}
@@ -3582,7 +3585,7 @@ snapshots:
 
   '@subsquid/util-internal@3.2.0': {}
 
-  '@subsquid/util-internal@3.3.0': {}
+  '@subsquid/util-internal@3.3.1': {}
 
   '@subsquid/util-timeout@2.3.2': {}
 
@@ -3825,17 +3828,17 @@ snapshots:
       inherits: 2.0.4
       readable-stream: 3.6.2
 
-  bn.js@5.2.3: {}
+  bn.js@5.2.4: {}
 
-  body-parser@2.2.2:
+  body-parser@2.3.0:
     dependencies:
       bytes: 3.1.2
-      content-type: 1.0.5
+      content-type: 2.0.0
       debug: 4.4.3
       http-errors: 2.0.1
       iconv-lite: 0.7.2
       on-finished: 2.4.1
-      qs: 6.15.2
+      qs: 6.15.3
       raw-body: 3.0.2
       type-is: 2.1.0
     transitivePeerDependencies:
@@ -4229,7 +4232,7 @@ snapshots:
   express@5.1.0:
     dependencies:
       accepts: 2.0.0
-      body-parser: 2.2.2
+      body-parser: 2.3.0
       content-disposition: 1.1.0
       content-type: 1.0.5
       cookie: 0.7.2
@@ -4247,8 +4250,8 @@ snapshots:
       once: 1.4.0
       parseurl: 1.3.3
       proxy-addr: 2.0.7
-      qs: 6.15.2
-      range-parser: 1.2.1
+      qs: 6.15.3
+      range-parser: 1.3.0
       router: 2.2.0
       send: 1.2.1
       serve-static: 2.2.1
@@ -4544,7 +4547,7 @@ snapshots:
 
   keccak256@1.0.6:
     dependencies:
-      bn.js: 5.2.3
+      bn.js: 5.2.4
       buffer: 6.0.3
       keccak: 3.0.4
 
@@ -4901,7 +4904,7 @@ snapshots:
       safe-stable-stringify: 2.5.0
       slow-redact: 0.3.2
       sonic-boom: 4.2.1
-      thread-stream: 3.1.0
+      thread-stream: 3.2.0
 
   pirates@4.0.7: {}
 
@@ -4993,9 +4996,10 @@ snapshots:
 
   punycode.js@2.3.1: {}
 
-  qs@6.15.2:
+  qs@6.15.3:
     dependencies:
-      side-channel: 1.1.0
+      es-define-property: 1.0.1
+      side-channel: 1.1.1
 
   quansync@0.2.11: {}
 
@@ -5005,7 +5009,7 @@ snapshots:
 
   quote-unquote@1.0.0: {}
 
-  range-parser@1.2.1: {}
+  range-parser@1.3.0: {}
 
   raw-body@3.0.2:
     dependencies:
@@ -5138,7 +5142,7 @@ snapshots:
       mime-types: 3.0.2
       ms: 2.1.3
       on-finished: 2.4.1
-      range-parser: 1.2.1
+      range-parser: 1.3.0
       statuses: 2.0.2
     transitivePeerDependencies:
       - supports-color
@@ -5180,7 +5184,7 @@ snapshots:
       object-inspect: 1.13.4
       side-channel-map: 1.0.1
 
-  side-channel@1.1.0:
+  side-channel@1.1.1:
     dependencies:
       es-errors: 1.3.0
       object-inspect: 1.13.4
@@ -5328,7 +5332,7 @@ snapshots:
     dependencies:
       any-promise: 1.3.0
 
-  thread-stream@3.1.0:
+  thread-stream@3.2.0:
     dependencies:
       real-require: 0.2.0
 
